@@ -2,3 +2,4 @@ playlists.json
 playlists.json.tmp
 app_log.csv
 venv/
+__pycache__/
